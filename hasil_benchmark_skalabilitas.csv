@@ -1,0 +1,56 @@
+N,Algoritma,Runtime_ms,Nodes_or_States,Protein_g,Optimality_Gap_%,Status
+10,Brute Force,0.4616,2047,78.7,0.0,OK
+10,Backtracking,0.039,69,78.7,0.0,OK
+10,Branch & Bound,0.0905,28,78.7,0.0,OK
+10,Greedy (Ratio),0.0172,10,77.8,1.14,OK
+10,Dynamic Programming,0.1866,2510,78.7,0.0,OK
+14,Brute Force,6.8406,32767,89.4,0.0,OK
+14,Backtracking,0.1036,295,89.4,0.0,OK
+14,Branch & Bound,0.0311,9,89.4,0.0,OK
+14,Greedy (Ratio),0.0214,14,89.4,0.0,OK
+14,Dynamic Programming,0.2468,3514,89.4,0.0,OK
+16,Brute Force,29.0016,131071,89.4,0.0,OK
+16,Backtracking,0.1465,438,89.4,0.0,OK
+16,Branch & Bound,0.0361,9,89.4,0.0,OK
+16,Greedy (Ratio),0.0254,16,89.4,0.0,OK
+16,Dynamic Programming,0.2813,4016,89.4,0.0,OK
+18,Brute Force,110.483,524287,89.4,0.0,OK
+18,Backtracking,0.2642,839,89.4,0.0,OK
+18,Branch & Bound,0.0435,9,89.4,0.0,OK
+18,Greedy (Ratio),0.0327,18,89.4,0.0,OK
+18,Dynamic Programming,0.4115,4518,89.4,0.0,OK
+20,Brute Force,452.4645,2097151,89.4,0.0,OK
+20,Backtracking,0.3492,1127,89.4,0.0,OK
+20,Branch & Bound,0.0441,9,89.4,0.0,OK
+20,Greedy (Ratio),0.0349,20,89.4,0.0,OK
+20,Dynamic Programming,0.3549,5020,89.4,0.0,OK
+30,Brute Force,,0,,,SKIPPED (Eksponensial)
+30,Backtracking,6.7374,23929,90.7,0.0,OK
+30,Branch & Bound,0.0587,7,90.7,0.0,OK
+30,Greedy (Ratio),0.0496,30,90.7,0.0,OK
+30,Dynamic Programming,0.5265,7530,90.7,0.0,OK
+50,Brute Force,,0,,,SKIPPED (Eksponensial)
+50,Backtracking,153.8363,576013,95.4,0.0,OK
+50,Branch & Bound,0.1074,11,95.4,0.0,OK
+50,Greedy (Ratio),0.0948,50,91.8,3.77,OK
+50,Dynamic Programming,0.879,12550,95.4,0.0,OK
+100,Brute Force,,0,,,SKIPPED (Eksponensial)
+100,Backtracking,,0,,,SKIPPED (Eksponensial)
+100,Branch & Bound,0.2946,151,100.8,0.0,OK
+100,Greedy (Ratio),0.1907,100,97.7,3.08,OK
+100,Dynamic Programming,1.6929,25100,100.8,0.0,OK
+250,Brute Force,,0,,,SKIPPED (Eksponensial)
+250,Backtracking,,0,,,SKIPPED (Eksponensial)
+250,Branch & Bound,0.5819,80,103.7,0.0,OK
+250,Greedy (Ratio),0.5289,250,101.9,1.74,OK
+250,Dynamic Programming,4.2542,62750,103.7,0.0,OK
+500,Brute Force,,0,,,SKIPPED (Eksponensial)
+500,Backtracking,,0,,,SKIPPED (Eksponensial)
+500,Branch & Bound,1.5361,614,114.6,0.0,OK
+500,Greedy (Ratio),1.1751,500,113.0,1.4,OK
+500,Dynamic Programming,8.6369,125500,114.6,0.0,OK
+1000,Brute Force,,0,,,SKIPPED (Eksponensial)
+1000,Backtracking,,0,,,SKIPPED (Eksponensial)
+1000,Branch & Bound,3.5596,1288,123.3,0.0,OK
+1000,Greedy (Ratio),2.6043,1000,121.7,1.3,OK
+1000,Dynamic Programming,17.5427,251000,123.3,0.0,OK
